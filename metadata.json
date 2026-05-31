@@ -1,0 +1,6 @@
+{
+  "name": "MedNexus 360",
+  "description": "An intelligent full-stack hospital flow management and patient journey platform with real-time predictive AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
